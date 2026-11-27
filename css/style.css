@@ -1,0 +1,80 @@
+/* Escreva o seu CSS aqui */
+body {
+    background-color: #ffdda6;
+    color: #000000;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    margin: 0;
+}
+
+header {
+    background-color: #ffce7d;
+    border-radius: 30px;
+    margin: 15px;
+    padding: 10px 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+header img {
+    width: 65px;
+}
+
+nav a {
+    color: #24170e;
+    margin-left: 12px;
+}
+
+main {
+    max-width: 650px;
+    margin: 25px auto;
+    padding: 0 15px;
+    text-align: center;
+}
+
+h1 {
+    background-color: #ffeac8;
+    border-radius: 25px;
+    padding: 12px;
+    text-align: center;
+    font-size: 24px;
+}
+
+.cards {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    text-align: center;
+    justify-content: center;
+}
+
+.card {
+    width: 200px;
+    color: white;
+    border-radius: 20px;
+    padding: 20px;
+    text-align: center;
+}
+
+.card img {
+    width: 100px;
+}
+
+#familias {
+    background-color: #216b11;
+    text-align: center;
+}
+
+#pocos {
+    background-color: #920d0d;
+    text-align: center;
+}
+
+.noticias {
+    background-color: #ffeac8;
+    border: 1px solid #bd853b;
+    border-radius: 20px;
+    padding: 15px 20px;
+    margin-top: 20px;
+    text-align: center;
+}
