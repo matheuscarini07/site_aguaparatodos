@@ -122,3 +122,23 @@ h1 {
 ul {
     list-style: none;
 }
+
+footer {
+    background-color: #ffce7d;
+    color: #24170e;
+    border-radius: 20px;
+    margin: 20px 15px 15px;
+    padding: 15px;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    text-align: left;
+}
+
+footer img {
+    width: 65px;
+}
+
+footer p {
+    margin: 5px 0;
+}
